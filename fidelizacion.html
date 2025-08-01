@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fidelización - TechStore</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap');
+        </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="regreso"><a href="index.html">TechStore</a></h1>
+        <nav>
+            <button class="menu-toggle" aria-label="Abrir menú"><i class="fa fa-bars"></i></button>
+            <ul>
+                <li><a href="index.html"><i class="fa fa-home"></i> Inicio</a></li>
+                <li><a href="catalogo.html"><i class="fa fa-shopping-bag"></i> Catálogo</a></li>
+                <li><a href="guia.html"><i class="fa fa-star"></i> Guías</a></li>
+                <li><a href="noticias.html" class="active"><i class="fa fa-newspaper"></i> Noticias</a></li>
+                <li><a href="comparativa.html"><i class="fa fa-sort-amount-desc"></i> Comparativas</a></li>
+                <li><a href="servicio.html"><i class="fa fa-cogs"></i> Servicio Técnico</a></li>
+                <li><a href="fidelizacion.html"><i class="fa fa-child"></i> Fidelización</a></li>
+                <li><a href="contacto.html"><i class="fa fa-phone-square"></i> Contacto</a></li>
+            </ul>
+            <div class="auth-buttons">
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="fidelizacion">
+            <h2 class="titulo-seccion"><i class="fa fa-bell" aria-hidden="true"></i> Recompensas por tu Fidelidad</h2>
+            <p>En <strong>TechStore</strong> premiamos tu preferencia. Únete a nuestro programa de fidelización y
+                comienza a disfrutar de increíbles beneficios.</p>
+
+            <div class="beneficios">
+                <div class="beneficio">
+                    <h3>🏆 Puntos por compra</h3>
+                    <p>Acumula 1 punto por cada dólar gastado y canjéalos por descuentos, productos o servicios.</p>
+                </div>
+
+                <div class="beneficio">
+                    <h3>🎁 Ofertas exclusivas</h3>
+                    <p>Acceso anticipado a promociones, lanzamientos especiales y precios únicos solo para miembros.</p>
+                </div>
+
+                <div class="beneficio">
+                    <h3>🚚 Envío prioritario</h3>
+                    <p>Recibe tus pedidos más rápido con envíos preferenciales sin costo adicional.</p>
+                </div>
+
+                <div class="beneficio">
+                    <h3>🔐 Membresía VIP</h3>
+                    <p>Clientes frecuentes pueden acceder a nuestra <strong>Membresía Tech+</strong> con beneficios
+                        premium.</p>
+                </div>
+            </div>
+
+            <h3 class="subtitulo-formulario">📝 Únete ahora</h3>
+            <form class="formulario-fidelizacion">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required aria-label="Tu nombre completo" />
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required aria-label="Tu correo electrónico" />
+
+                <label for="telefono">Teléfono (opcional):</label>
+                <input type="tel" id="telefono" name="telefono" aria-label="Tu número de teléfono (opcional)" />
+
+                <button type="submit">Registrarme</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 TechStore. Todos los derechos reservados.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

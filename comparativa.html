@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Comparativas - TechStore</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap');
+
+        .detalle {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="regreso"><a href="index.html">TechStore</a></h1>
+        <nav>
+            <button class="menu-toggle" aria-label="Abrir menú"><i class="fa fa-bars"></i></button>
+            <ul>
+                <li><a href="index.html"><i class="fa fa-home"></i> Inicio</a></li>
+                <li><a href="catalogo.html"><i class="fa fa-shopping-bag"></i> Catálogo</a></li>
+                <li><a href="guia.html"><i class="fa fa-star"></i> Guías</a></li>
+                <li><a href="noticias.html" class="active"><i class="fa fa-newspaper"></i> Noticias</a></li>
+                <li><a href="comparativa.html"><i class="fa fa-sort-amount-desc"></i> Comparativas</a></li>
+                <li><a href="servicio.html"><i class="fa fa-cogs"></i> Servicio Técnico</a></li>
+                <li><a href="fidelizacion.html"><i class="fa fa-child"></i> Fidelización</a></li>
+                <li><a href="contacto.html"><i class="fa fa-phone-square"></i> Contacto</a></li>
+            </ul>
+            <div class="auth-buttons">
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="comparativas">
+            <h2 class="titulo-seccion"><i class="fa fa-eye" aria-hidden="true"></i> ROG Zephyrus G14 vs MacBook Pro 13</h2>
+
+            <div class="comparativa-cards">
+                <div class="card-producto destacado">
+                    <h3>ROG Zephyrus G14</h3>
+                    <img src="Image/1. ROG Zephyrus G14.png" alt="ROG Zephyrus G14 - Laptop gaming con Ryzen 9 7940HS" />
+                    <ul>
+                        <li><strong>Procesador:</strong> AMD Ryzen 9 7940HS</li>
+                        <li><strong>Gráficos:</strong> Radeon RX 7600S</li>
+                        <li><strong>Pantalla:</strong> 14" QHD 165Hz</li>
+                        <li><strong>Autonomía:</strong> 8 horas</li>
+                        <li><strong>Precio:</strong> $2450</li>
+                        <li><strong>Ideal para:</strong> Gaming, diseño, potencia</li>
+                    </ul>
+                    <p class="detalle">
+                        Esta laptop cuenta con un diseño compacto pero potente, ideal para quienes buscan rendimiento sin sacrificar portabilidad. También tiene buen soporte de refrigeración y una excelente pantalla para tareas creativas.
+                    </p>
+                    <button class="toggle-btn">Leer más</button>
+                </div>
+
+                <div class="card-producto destacado">
+                    <h3>MacBook Pro 13</h3>
+                    <img src="Image/8. MacBook Pro 13.png" alt="MacBook Pro 13 - Laptop compacta con M2" />
+                    <ul>
+                        <li><strong>Procesador:</strong> Apple M2</li>
+                        <li><strong>Gráficos:</strong> GPU integrada M2</li>
+                        <li><strong>Pantalla:</strong> 13" Retina</li>
+                        <li><strong>Autonomía:</strong> Hasta 18 horas</li>
+                        <li><strong>Precio:</strong> $1299</li>
+                        <li><strong>Ideal para:</strong> Oficina, estudio, edición ligera</li>
+                    </ul>
+                    <p class="detalle">
+                        La MacBook Pro 13 es ideal para usuarios de Apple que priorizan portabilidad, duración de batería y una experiencia fluida. Su chip M2 ofrece eficiencia energética y rendimiento sólido para la mayoría de tareas.
+                    </p>
+                    <button class="toggle-btn">Leer más</button>
+                </div>
+            </div>
+
+            <p class="nota"><strong>💡 Consejo:</strong> Si buscas una laptop gamer potente, el ROG G14 es ideal. Si prefieres portabilidad y batería, la MacBook Pro 13 ofrece excelente rendimiento para el día a día.</p>
+
+            <h2 class="titulo-seccion"><i class="fa fa-eye" aria-hidden="true"></i> Radeon RX 7900 XTX vs ZOTAC RTX 3080 Ti</h2>
+            <div class="comparativa-cards">
+                <div class="card-producto destacado">
+                    <h3>Radeon RX 7900 XTX</h3>
+                    <img src="Image/7. Radeon™ RX 7900 XTX.png" alt="Radeon RX 7900 XTX - Tarjeta gráfica AMD" />
+                    <ul>
+                        <li><strong>Memoria:</strong> 24GB GDDR6</li>
+                        <li><strong>Núcleos:</strong> 6144 Stream Processors</li>
+                        <li><strong>Consumo:</strong> 355W</li>
+                        <li><strong>Ray Tracing:</strong> Sí</li>
+                        <li><strong>Precio:</strong> $499</li>
+                        <li><strong>Ideal para:</strong> Gaming 4K, creadores de contenido</li>
+                    </ul>
+                    <p class="detalle">
+                        La Radeon RX 7900 XTX es una de las tarjetas más potentes de AMD, ideal para juegos en 4K y tareas exigentes de edición de video o modelado 3D. Destaca por su gran cantidad de memoria y eficiencia en ray tracing.
+                    </p>
+                    <button class="toggle-btn">Leer más</button>
+                </div>
+                <div class="card-producto destacado">
+                    <h3>ZOTAC RTX 3080 Ti</h3>
+                    <img src="Image/16. ZOTAC RTX 3080 Ti.png" alt="ZOTAC RTX 3080 Ti - Tarjeta gráfica NVIDIA" />
+                    <ul>
+                        <li><strong>Memoria:</strong> 12GB GDDR6X</li>
+                        <li><strong>Núcleos:</strong> 10240 CUDA Cores</li>
+                        <li><strong>Consumo:</strong> 350W</li>
+                        <li><strong>Ray Tracing:</strong> Sí</li>
+                        <li><strong>Precio:</strong> $899</li>
+                        <li><strong>Ideal para:</strong> Gaming ultra, VR, productividad</li>
+                    </ul>
+                    <p class="detalle">
+                        La ZOTAC RTX 3080 Ti es una tarjeta de alto rendimiento de NVIDIA, perfecta para gaming ultra en resoluciones altas y experiencias de realidad virtual. Su potencia la hace ideal para usuarios exigentes.
+                    </p>
+                    <button class="toggle-btn">Leer más</button>
+                </div>
+            </div>
+            <p class="nota"><strong>💡 Consejo:</strong> La RX 7900 XTX es ideal para quienes buscan mucha memoria y buen precio en 4K, mientras que la RTX 3080 Ti destaca en ray tracing y VR.</p>
+
+            <h2 class="titulo-seccion"><i class="fa fa-eye" aria-hidden="true"></i> Galaxy S25 Ultra vs iPhone 15 Pro</h2>
+            <div class="comparativa-cards">
+                <div class="card-producto destacado">
+                    <h3>Galaxy S25 Ultra</h3>
+                    <img src="Image/2. Galaxy S25 Ultra.png" alt="Galaxy S25 Ultra - Smartphone premium Samsung" />
+                    <ul>
+                        <li><strong>Pantalla:</strong> 6.8" QHD+ AMOLED</li>
+                        <li><strong>Procesador:</strong> Snapdragon 8 Gen 3</li>
+                        <li><strong>Cámara:</strong> 200MP principal</li>
+                        <li><strong>Batería:</strong> 5000mAh</li>
+                        <li><strong>Precio:</strong> $599</li>
+                        <li><strong>Ideal para:</strong> Fotografía, productividad, S Pen</li>
+                    </ul>
+                    <p class="detalle">
+                        El Galaxy S25 Ultra es el buque insignia de Samsung, con cámara de alta resolución, pantalla de gran calidad y el S Pen para productividad avanzada.
+                    </p>
+                    <button class="toggle-btn">Leer más</button>
+                </div>
+                <div class="card-producto destacado">
+                    <h3>iPhone 15 Pro</h3>
+                    <img src="Image/3. iPhone 15 Pro.png" alt="iPhone 15 Pro - Smartphone premium Apple" />
+                    <ul>
+                        <li><strong>Pantalla:</strong> 6.1" Super Retina XDR</li>
+                        <li><strong>Procesador:</strong> Apple A17 Pro</li>
+                        <li><strong>Cámara:</strong> 48MP principal</li>
+                        <li><strong>Batería:</strong> 3274mAh</li>
+                        <li><strong>Precio:</strong> $999</li>
+                        <li><strong>Ideal para:</strong> Ecosistema Apple, video, rendimiento</li>
+                    </ul>
+                    <p class="detalle">
+                        El iPhone 15 Pro ofrece integración total con el ecosistema Apple, excelente rendimiento y grabación de video profesional, ideal para usuarios exigentes.
+                    </p>
+                    <button class="toggle-btn">Leer más</button>
+                </div>
+            </div>
+            <p class="nota"><strong>💡 Consejo:</strong> El Galaxy S25 Ultra es ideal para quienes buscan fotografía y productividad, mientras que el iPhone 15 Pro destaca en video y experiencia Apple.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 TechStore. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const botones = document.querySelectorAll(".toggle-btn");
+
+            botones.forEach(boton => {
+                boton.addEventListener("click", () => {
+                    const detalle = boton.previousElementSibling; // El <p> con clase 'detalle'
+                    const visible = detalle.style.display === "block"; // Comprobamos si está visible
+
+                    // Cambiamos el estilo de display
+                    detalle.style.display = visible ? "none" : "block";
+
+                    // Actualizamos el texto del botón
+                    boton.textContent = visible ? "Leer más" : "Leer menos";
+                });
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Guías de compra y recomendaciones para elegir productos de tecnología en TechStore.">
+    <title>Guías - TechStore</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap');
+        </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="regreso"><a href="index.html">TechStore</a></h1>
+        <nav>
+            <button class="menu-toggle" aria-label="Abrir menú"><i class="fa fa-bars"></i></button>
+            <ul>
+                <li><a href="index.html"><i class="fa fa-home"></i> Inicio</a></li>
+                <li><a href="catalogo.html"><i class="fa fa-shopping-bag"></i> Catálogo</a></li>
+                <li><a href="guia.html"><i class="fa fa-star"></i> Guías</a></li>
+                <li><a href="noticias.html" class="active"><i class="fa fa-newspaper"></i> Noticias</a></li>
+                <li><a href="comparativa.html"><i class="fa fa-sort-amount-desc"></i> Comparativas</a></li>
+                <li><a href="servicio.html"><i class="fa fa-cogs"></i> Servicio Técnico</a></li>
+                <li><a href="fidelizacion.html"><i class="fa fa-child"></i> Fidelización</a></li>
+                <li><a href="contacto.html"><i class="fa fa-phone-square"></i> Contacto</a></li>
+            </ul>
+            <div class="auth-buttons">
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="guias">
+            <h2 class="titulo-seccion"><i class="fa fa-check-square"></i> Guías de Compra y Recomendaciones</h2>
+            <div class="contenedor-guias">
+                <article class="guia">
+                    <h3>🖥️ Cómo elegir tu primera laptop</h3>
+                    <p>¿Eres estudiante o profesional? Aprende a elegir la laptop ideal para ti.</p>
+                    <a href="#!" class="btn-leer-mas">Leer más</a>
+                    <div class="contenido-oculto">
+                        <p>Considera el procesador, memoria RAM, almacenamiento, peso y duración de la batería según tus necesidades diarias.</p>
+                    </div>
+                </article>
+
+                <article class="guia">
+                    <h3>🧠 SSD vs HDD: ¿Qué debes comprar?</h3>
+                    <p>¿No sabes si necesitas velocidad o almacenamiento masivo?</p>
+                    <a href="#!" class="btn-leer-mas">Leer más</a>
+                    <div class="contenido-oculto">
+                        <p>Los SSD son más rápidos y resistentes, pero los HDD son más baratos por gigabyte. Para la mayoría, un SSD es mejor para el sistema operativo.</p>
+                    </div>
+                </article>
+
+                <article class="guia">
+                    <h3>📱 Smartphone ideal en 2025</h3>
+                    <p>¿Vale la pena el último modelo? Aquí te lo contamos.</p>
+                    <a href="#!" class="btn-leer-mas">Leer más</a>
+                    <div class="contenido-oculto">
+                        <p>Busca pantallas OLED, buena autonomía, 5G y al menos 8 GB de RAM. Revisa también el soporte de actualizaciones.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 TechStore. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        const botones = document.querySelectorAll(".btn-leer-mas");
+        botones.forEach(btn => {
+            btn.addEventListener("click", () => {
+                const contenido = btn.nextElementSibling;
+                contenido.classList.toggle("mostrar");
+                btn.textContent = contenido.classList.contains("mostrar") ? "Leer menos" : "Leer más";
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

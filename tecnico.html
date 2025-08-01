@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Ficha Técnica - Solicitud</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #4bd6f2 0%, #2575fc 100%);
+      color: #f0f0f5;
+      padding: 2rem 1rem;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .contenedor {
+      background: rgba(255, 255, 255, 0.95);
+      color: #222;
+      padding: 2.5rem 3rem;
+      border-radius: 15px;
+      max-width: 600px;
+      width: 100%;
+      box-shadow: 0 8px 24px rgba(37, 117, 252, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .contenedor:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 40px rgba(37, 117, 252, 0.6);
+    }
+
+    h2 {
+      text-align: center;
+      font-weight: 700;
+      font-size: 2.2rem;
+      margin-bottom: 2rem;
+      letter-spacing: 1.2px;
+      color: #2575fc;
+      text-shadow: 1px 1px 4px rgba(37, 117, 252, 0.6);
+    }
+
+    .campo {
+      margin-bottom: 1.5rem;
+      transition: background-color 0.3s ease;
+      border-radius: 8px;
+      padding: 0.5rem;
+    }
+
+    .campo label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.4rem;
+      color: #555;
+    }
+
+    .campo select,
+    .campo input {
+      width: 100%;
+      padding: 12px 15px;
+      font-size: 1rem;
+      border: 2px solid #2575fc;
+      border-radius: 8px;
+      background: #f7f9ff;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .campo select:focus,
+    .campo input:focus {
+      outline: none;
+      border-color: #34b7ef;
+      box-shadow: 0 0 8px rgba(106, 17, 203, 0.5);
+      background: #fff;
+    }
+
+    .campo span {
+      font-weight: 500;
+      font-size: 1rem;
+      color: #333;
+    }
+
+    .resumen {
+      background: #2575fc;
+      color: white;
+      font-weight: 700;
+      font-size: 1.25rem;
+      padding: 1.2rem 1.5rem;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 6px 16px rgba(37, 117, 252, 0.5);
+      user-select: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .resumen:hover {
+      background-color: #2bb6fb;
+      box-shadow: 0 8px 24px rgba(77, 193, 255, 0.7);
+    }
+
+    @media (max-width: 480px) {
+      .contenedor {
+        padding: 2rem 1.5rem;
+      }
+    }
+
+    h2 {
+      font-size: 1.8rem;
+    }
+
+    .campo select,
+    .campo input {
+      padding: 10px 12px;
+      font-size: 0.95rem;
+    }
+
+    .resumen {
+      font-size: 1.1rem;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="contenedor">
+    <h2>Ficha Técnica del Servicio</h2>
+
+    <div class="campo"><label>Fecha:</label><span id="fecha"></span></div>
+    <div class="campo"><label>Hora:</label><span id="hora"></span></div>
+    <div class="campo"><label>Nombre:</label><span id="nombre"></span></div>
+    <div class="campo"><label>Correo:</label><span id="correo"></span></div>
+    <div class="campo"><label>Equipo:</label><span id="equipo"></span></div>
+    <div class="campo"><label>Problema:</label><span id="problema"></span></div>
+
+    <div class="campo">
+      <label for="distrito">Selecciona distrito:</label>
+      <select id="distrito" onchange="calcularCosto()">
+        <option value="">-- Selecciona --</option>
+        <option value="Piura">Piura</option>
+        <option value="Castilla">Castilla</option>
+        <option value="Veintiséis de Octubre">Veintiséis de Octubre</option>
+        <option value="Catacaos">Catacaos</option>
+        <option value="La Arena">La Arena</option>
+        <option value="La Unión">La Unión</option>
+      </select>
+    </div>
+
+    <div class="resumen">
+      <strong>Costo estimado de visita técnica:</strong> <span id="costo">S/ --</span>
+    </div>
+  </div>
+
+  <script>
+    function getParam(name) {
+      const url = new URL(window.location.href);
+      return url.searchParams.get(name) || '';
+    }
+
+    function calcularCosto() {
+      const distrito = document.getElementById('distrito').value;
+      const costos = {
+        "Piura": 15,
+        "Castilla": 18,
+        "Veintiséis de Octubre": 17,
+        "Catacaos": 22,
+        "La Arena": 30,
+        "La Unión": 28
+      };
+      const costo = costos[distrito] ? `S/ ${costos[distrito]}.00` : 'S/ --';
+      document.getElementById('costo').innerText = costo;
+    }
+
+    document.getElementById("nombre").innerText = getParam("nombre");
+    document.getElementById("correo").innerText = getParam("correo");
+    document.getElementById("equipo").innerText = getParam("equipo");
+    document.getElementById("problema").innerText = getParam("problema");
+
+    const fechaActual = new Date();
+    document.getElementById("fecha").innerText = fechaActual.toLocaleDateString();
+    document.getElementById("hora").innerText = fechaActual.toLocaleTimeString();
+  </script>
+</body>
+
+</html>

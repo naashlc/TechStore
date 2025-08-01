@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inicio - TechStore</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap');
+    </style>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cal+Sans&display=swap');
+    </style>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+    </style>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="regreso"><a href="index.html">TechStore</a></h1>
+        <h2 id="saludoUsuario"></h2>
+        <nav>
+            <button class="menu-toggle" aria-label="Abrir menú"><i class="fa fa-bars"></i></button>
+            <ul>
+                <li><a href="index.html"><i class="fa fa-home"></i> Inicio</a></li>
+                <li><a href="catalogo.html"><i class="fa fa-shopping-bag"></i> Catálogo</a></li>
+                <li><a href="guia.html"><i class="fa fa-star"></i> Guías</a></li>
+                <li><a href="noticias.html" class="active"><i class="fa fa-newspaper"></i> Noticias</a></li>
+                <li><a href="comparativa.html"><i class="fa fa-sort-amount-desc"></i> Comparativas</a></li>
+                <li><a href="servicio.html"><i class="fa fa-cogs"></i> Servicio Técnico</a></li>
+                <li><a href="fidelizacion.html"><i class="fa fa-child"></i> Fidelización</a></li>
+                <li><a href="contacto.html"><i class="fa fa-phone-square"></i> Contacto</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn-login" target="_blank"> <i class="fa fa-sign-in"></i> Iniciar sesión</a>
+                <a href="registro.html" class="btn-register" target="_blank"><i class="fa fa-address-book"></i> Registrarse</a>
+                <a href="#" class="btn-logout" id="btnLogout" style="display:none"><i class="fa fa-sign-out"></i> Cerrar sesión</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="bienvenida">
+        <div class="bienvenida-texto">
+            <h2>Bienvenido a TechStore</h2>
+            <p>
+                La mejor tienda de tecnología, donde encontrarás los productos más
+                innovadores con la mejor atención al cliente. ¡Compra lo último en
+                tecnología hoy mismo!
+            </p>
+            <a href="catalogo.html" class="cta-btn"><i class="fa fa-info-circle"></i> Ver productos</a>
+        </div>
+    </section>
+
+    <section class="productos-stock">
+        <h2 class="latido">¡PRODUCTOS MAS VENDIDOS!</h2>
+        <div class="productos">
+            <!-- Producto 1 -->
+            <article class="producto">
+                <img src="Image/1. ROG Zephyrus G14.png" alt="ROG Zephyrus G14" />
+                <h3>ROG Zephyrus G14</h3>
+                <p>Potencia y elegancia para gamers y profesionales.</p>
+                <p class="precio">$2450</p>
+            </article>
+
+            <article class="producto">
+                <img src="Image/2. Galaxy S25 Ultra.png" alt="Galaxy S25 Ultra" />
+                <h3>Galaxy S25 Ultra</h3>
+                <p>Perfecto para productividad y creatividad.</p>
+                <p class="precio">$599</p>
+            </article>
+
+            <article class="producto">
+                <img src="Image/3. iPhone 15 Pro.png" alt="iPhone 15 Pro" />
+                <h3>iPhone 15 Pro</h3>
+                <p>
+                    La última tecnología en tu mano. Con el nuevo chip A17 y una cámara
+                    impresionante.
+                </p>
+                <p class="precio">$999</p>
+            </article>
+
+            <article class="producto">
+                <img src="Image/4. PlayStation 5.png" alt="PlayStation 5" />
+                <h3>PlayStation 5</h3>
+                <p>
+                    La consola que ha cambiado el juego. Experiencia 4K,
+                    retroalimentación háptica y mucho más.
+                </p>
+                <p class="precio">$499</p>
+            </article>
+
+            <article class="producto">
+                <img src="Image/5. Nintendo Switch OLED.png" alt="Nintendo Switch OLED" />
+                <h3>Nintendo Switch OLED</h3>
+                <p>
+                    Juega donde quieras con la consola híbrida de Nintendo, ahora con
+                    pantalla OLED.
+                </p>
+                <p class="precio">$349</p>
+            </article>
+        </div>
+        <a href="catalogo.html" class="cta-btn ver-todo"><i class="fa fa-shopping-cart"></i> Ver todo el catálogo</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 TechStore. Todos los derechos reservados.</p>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+    // Control de botones de login/registro/cerrar sesión
+    function actualizarBotonesAuth() {
+        const btnLogin = document.querySelector('.btn-login');
+        const btnRegister = document.querySelector('.btn-register');
+        const btnLogout = document.getElementById('btnLogout');
+        const isLogged = localStorage.getItem('usuarioLogueado') === 'true';
+        if (isLogged) {
+            btnLogin.style.display = 'none';
+            btnRegister.style.display = 'none';
+            btnLogout.style.display = 'inline-block';
+        } else {
+            btnLogin.style.display = 'inline-block';
+            btnRegister.style.display = 'inline-block';
+            btnLogout.style.display = 'none';
+        }
+    }
+    document.addEventListener('DOMContentLoaded', function() {
+        actualizarBotonesAuth();
+        const btnLogout = document.getElementById('btnLogout');
+        if (btnLogout) {
+            btnLogout.addEventListener('click', function(e) {
+                e.preventDefault();
+                localStorage.removeItem('usuarioLogueado');
+                actualizarBotonesAuth();
+                location.reload();
+            });
+        }
+    });
+    </script>
+</body>
+
+</html>

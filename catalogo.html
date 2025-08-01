@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Catálogo - TechStore</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap');
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="regreso"><a href="index.html">TechStore</a></h1>
+        <nav>
+            <button class="menu-toggle" aria-label="Abrir menú"><i class="fa fa-bars"></i></button>
+            <ul>
+                <li><a href="index.html"><i class="fa fa-home"></i> Inicio</a></li>
+                <li><a href="catalogo.html"><i class="fa fa-shopping-bag"></i> Catálogo</a></li>
+                <li><a href="guia.html"><i class="fa fa-star"></i> Guías</a></li>
+                <li><a href="noticias.html" class="active"><i class="fa fa-newspaper"></i> Noticias</a></li>
+                <li><a href="comparativa.html"><i class="fa fa-sort-amount-desc"></i> Comparativas</a></li>
+                <li><a href="servicio.html"><i class="fa fa-cogs"></i> Servicio Técnico</a></li>
+                <li><a href="fidelizacion.html"><i class="fa fa-child"></i> Fidelización</a></li>
+                <li><a href="contacto.html"><i class="fa fa-phone-square"></i> Contacto</a></li>
+            </ul>
+            <div class="auth-buttons">
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="catalogo">
+            <h2 class="titulo-seccion">¡Explora lo Mejor de Nuestra Tienda!</h2>
+            <div class="filtros">
+                <label for="categoria">Filtrar por categoría:</label>
+                <select id="categoria">
+                    <option value="todos">Todos</option>
+                    <option value="laptops">Laptops</option>
+                    <option value="celulares">Celulares</option>
+                    <option value="perifericos">Periféricos</option>
+                    <option value="consolas">Consolas</option>
+                    <option value="tarjetasdevideo">Tarjetas de video</option>
+                    <option value="pc">PC</option>
+                    <option value="smartwatch">Smartwatch</option>
+                </select>
+            </div>
+            
+            <section class="productos">
+                <article class="producto" data-categoria="laptops">
+                    <img src="Image/1. ROG Zephyrus G14.png" alt="ROG Zephyrus G14" />
+                    <h3>ROG Zephyrus G14</h3>
+                    <p>La potencia, la precisión y la elegancia definen al Zephyrus G14 de 2024. Este modelo tiene un
+                        diseño sofisticado y un rendimiento excepcional.</p>
+                    <p class="precio">$2450</p>
+                </article>
+
+                <article class="producto" data-categoria="celulares">
+                    <img src="Image/2. Galaxy S25 Ultra.png"
+                        alt="Samsung Galaxy S25 Ultra">
+                    <h3>Galaxy S25 Ultra</h3>
+                    <p>Diseño redondeado, marco de titanio y el S Pen incorporado, un diseño audaz para la nueva serie
+                        Galaxy.</p>
+                    <p class="precio">$599</p>
+                </article>
+
+                <article class="producto" data-categoria="perifericos">
+                    <img src="Image/6. ROG Azoth.png"
+                        alt="Teclado Mecánico RGB" />
+                    <h3>ROG Azoth</h3>
+                    <p>Teclado gamer personalizable ROG Azoth con factor de forma de 75%, switches mecánicos
+                        prelubricados, pantalla OLED y tecnología SpeedNova.</p>
+                    <p class="precio">$89</p>
+                </article>
+
+                <article class="producto" data-categoria="tarjetasdevideo">
+                    <img src="Image/7. Radeon™ RX 7900 XTX.png"
+                        alt="Tarjeta Gráfica RX 7700 XT" />
+                    <h3>Radeon™ RX 7900 XTX</h3>
+                    <p>La Radeon RX 7900 XTX es una tarjeta gráfica de AMD diseñada para ofrecer un rendimiento
+                        excepcional en juegos 4K.</p>
+                    <p class="precio">$499</p>
+                </article>
+
+                <article class="producto" data-categoria="laptops">
+                    <img src="Image/8. MacBook Pro 13.png"
+                        alt="MacBook Pro 13" />
+                    <h3>MacBook Pro 13</h3>
+                    <p>Potente, elegante y con una pantalla retina que lleva la productividad y creatividad a otro
+                        nivel.</p>
+                    <p class="precio">$1299</p>
+                </article>
+
+                <article class="producto" data-categoria="smartwatch">
+                    <img src="Image/9. Smartwatch Fenix 7.png"
+                        alt="Smartwatch Fenix 7" />
+                    <h3>Fenix 7 Smartwatch</h3>
+                    <p>Perfecto para deportistas, con GPS avanzado, monitoreo de salud y una batería de larga duración.
+                    </p>
+                    <p class="precio">$699</p>
+                </article>
+
+                <article class="producto" data-categoria="consolas">
+                    <img src="Image/4. PlayStation 5.png" alt="PlayStation 5" />    
+                    <h3>PlayStation 5</h3>
+                    <p>La consola que ha cambiado el juego. Experiencia 4K, retroalimentación háptica y mucho más.</p>
+                    <p class="precio">$499</p>
+                </article>
+                <article class="producto" data-categoria="laptops">
+                    <img src="Image/10. Lenovo Legion 5.png" alt="Lenovo Legion 5" />
+                    <h3>Lenovo Legion 5</h3>
+                    <p>Laptop gamer con Ryzen 7 y RTX 3060, ideal para jugar y trabajar con alto rendimiento.</p>
+                    <p class="precio">$1049</p>
+                </article>
+
+                <article class="producto" data-categoria="laptops">
+                    <img src="Image/11. HP Envy 13.png" alt="HP Envy 13" />
+                    <h3>HP Envy 13</h3>
+                    <p>Diseño elegante con pantalla Full HD táctil y procesador Intel Core i7.</p>
+                    <p class="precio">$899</p>
+                </article>
+
+                <article class="producto" data-categoria="celulares">
+                    <img src="Image/12. Xiaomi 13T Pro.png" alt="Xiaomi 13T Pro" />
+                    <h3>Xiaomi 13T Pro</h3>
+                    <p>Pantalla AMOLED de 144Hz, cámara Leica y carga ultra rápida de 120W.</p>
+                    <p class="precio">$699</p>
+                </article>
+
+                <article class="producto" data-categoria="celulares">
+                    <img src="Image/13. Google Pixel 8 Pro.png" alt="Google Pixel 8 Pro" />
+                    <h3>Google Pixel 8 Pro</h3>
+                    <p>El mejor software de Android con cámara de última generación y actualizaciones garantizadas.</p>
+                    <p class="precio">$999</p>
+                </article>
+
+                <article class="producto" data-categoria="perifericos">
+                    <img src="Image/14. HyperX Cloud II.png" alt="Auriculares HyperX Cloud II" />
+                    <h3>HyperX Cloud II</h3>
+                    <p>Sonido envolvente 7.1, comodidad premium y micrófono desmontable para juegos o streaming.</p>
+                    <p class="precio">$99</p>
+                </article>
+
+                <article class="producto" data-categoria="perifericos">
+                    <img src="Image/15. LG Ultragear 27”.png" alt="Monitor LG Ultragear" />
+                    <h3>LG Ultragear 27”</h3>
+                    <p>Monitor gaming de 180Hz con 1ms de respuesta y resolución HDR.</p>
+                    <p class="precio">$299</p>
+                </article>
+
+                <article class="producto" data-categoria="tarjetasdevideo">
+                    <img src="Image/16. ZOTAC RTX 3080 Ti.png" alt="RTX 3080 Ti" />
+                    <h3>ZOTAC RTX 3080 Ti</h3>
+                    <p>Diseñada para ultra rendimiento en juegos AAA con ray tracing.</p>
+                    <p class="precio">$899</p>
+                </article>
+
+                <article class="producto" data-categoria="pc">
+                    <img src="Image/17. CoolerMaster Gaming PC.png" alt="CoolerMaster PC Gamer" />
+                    <h3>CoolerMaster Gaming PC</h3>
+                    <p>PC personalizada con enfriamiento líquido, Ryzen 9 y RTX 4070 Ti.</p>
+                    <p class="precio">$1799</p>
+                </article>
+
+                <article class="producto" data-categoria="pc">
+                    <img src="Image/18. MSI Infinite RS.png" alt="MSI Infinite RS" />
+                    <h3>MSI Infinite RS</h3>
+                    <p>Diseño profesional, Intel i9, refrigeración avanzada y GeForce RTX 4080.</p>
+                    <p class="precio">$2399</p>
+                </article>
+
+                <article class="producto" data-categoria="consolas">
+                    <img src="Image/5. Nintendo Switch OLED.png" alt="Nintendo Switch OLED" />
+                    <h3>Nintendo Switch OLED</h3>
+                    <p>Versión mejorada con pantalla OLED de 7", audio mejorado y base con puerto LAN.</p>
+                    <p class="precio">$349</p>
+                </article>
+
+                <article class="producto" data-categoria="smartwatch">
+                    <img src="Image/19. Samsung Galaxy Watch 6.png" alt="Samsung Galaxy Watch 6" />
+                    <h3>Galaxy Watch 6</h3>
+                    <p>Reloj con pantalla Super AMOLED, detección de caídas y análisis de composición corporal.</p>
+                    <p class="precio">$399</p>
+                </article>
+
+                <article class="producto" data-categoria="smartwatch">
+                    <img src="Image/20. Amazfit GTR 4.png" alt="Amazfit GTR 4" />
+                    <h3>Amazfit GTR 4</h3>
+                    <p>Reloj deportivo con Alexa integrada, batería de hasta 14 días y GPS dual.</p>
+                    <p class="precio">$199</p>
+                </article>
+
+                <article class="producto" data-categoria="pc">
+                    <img src="Image/21. Alienware Aurora R13.png" alt="Alienware Aurora R13" />
+                    <h3>Alienware Aurora R13</h3>
+                    <p>Diseño icónico con Core i7 de 12ª gen, RTX 3080 y 1TB SSD.</p>
+                    <p class="precio">$1899</p>
+                </article>
+
+                <article class="producto" data-categoria="perifericos">
+                    <img src="Image/22. Logitech StreamCam.png" alt="Cámara Logitech StreamCam" />
+                    <h3>Logitech StreamCam</h3>
+                    <p>Captura Full HD 1080p a 60fps con enfoque automático para streaming profesional.</p>
+                    <p class="precio">$169</p>
+                </article>
+
+                <article class="producto" data-categoria="tarjetasdevideo">
+                    <img src="Image/23. Intel Arc A770.png" alt="Intel Arc A770" />
+                    <h3>Intel Arc A770</h3>
+                    <p>Tarjeta gráfica con 16GB GDDR6 para gamers y creadores, una nueva opción en el mercado.</p>
+                    <p class="precio">$349</p>
+                </article>
+                <article class="producto" data-categoria="laptops">
+                    <img src="Image/24. ASUS TUF Gaming F15.png" alt="ASUS TUF F15" />
+                    <h3>ASUS TUF Gaming F15</h3>
+                    <p>Laptop resistente para gaming, con Intel Core i7 y RTX 3050 Ti.</p>
+                    <p class="precio">$899</p>
+                </article>
+
+                <article class="producto" data-categoria="celulares">
+                    <img src="Image/25. Motorola Edge 40.png" alt="Motorola Edge 40" />
+                    <h3>Motorola Edge 40</h3>
+                    <p>Pantalla OLED de 144Hz, diseño curvo premium y carga rápida de 68W.</p>
+                    <p class="precio">$499</p>
+                </article>
+
+                <article class="producto" data-categoria="smartwatch">
+                    <img src="Image/26. Fitbit Versa 4.png" alt="Fitbit Versa 4" />
+                    <h3>Fitbit Versa 4</h3>
+                    <p>Seguimiento de salud y ejercicio con GPS, sueño y compatibilidad con Alexa.</p>
+                    <p class="precio">$179</p>
+                </article>
+
+
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 TechStore. Todos los derechos reservados.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

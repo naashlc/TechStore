@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+    content="Servicio técnico especializado para tus dispositivos en TechStore. Reparación, diagnóstico, mantenimiento y más.">
+  <meta name="keywords"
+    content="servicio técnico, reparación, diagnóstico, mantenimiento, laptops, smartphones, PC, TechStore">
+  <meta name="author" content="TechStore">
+  <title>Servicio Técnico - TechStore</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap');
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1 id="regreso"><a href="index.html">TechStore</a></h1>
+    <nav>
+      <button class="menu-toggle" aria-label="Abrir menú"><i class="fa fa-bars"></i></button>
+      <ul>
+                <li><a href="index.html"><i class="fa fa-home"></i> Inicio</a></li>
+                <li><a href="catalogo.html"><i class="fa fa-shopping-bag"></i> Catálogo</a></li>
+                <li><a href="guia.html"><i class="fa fa-star"></i> Guías</a></li>
+                <li><a href="noticias.html" class="active"><i class="fa fa-newspaper"></i> Noticias</a></li>
+                <li><a href="comparativa.html"><i class="fa fa-sort-amount-desc"></i> Comparativas</a></li>
+                <li><a href="servicio.html"><i class="fa fa-cogs"></i> Servicio Técnico</a></li>
+                <li><a href="fidelizacion.html"><i class="fa fa-child"></i> Fidelización</a></li>
+                <li><a href="contacto.html"><i class="fa fa-phone-square"></i> Contacto</a></li>
+            </ul>
+      <div class="auth-buttons">
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="servicio-tecnico">
+      <h2 class="titulo-seccion"><i class="fa fa-wrench" aria-hidden="true"></i> Servicio Técnico Especializado</h2>
+      <p>En <strong>TechStore</strong> contamos con un equipo técnico certificado y especializado para resolver
+        cualquier inconveniente que tengas con tus dispositivos.</p>
+
+      <div class="servicios-lista">
+        <article class="servicio">
+          <h3>🔧 Reparaciones</h3>
+          <p>Cambio de pantallas, baterías, teclados y otros componentes defectuosos.</p>
+        </article>
+        <article class="servicio">
+          <h3>🧪 Diagnóstico</h3>
+          <p>Revisión técnica con informe detallado del problema de tu equipo.</p>
+        </article>
+        <article class="servicio">
+          <h3>💾 Mantenimiento</h3>
+          <p>Limpieza interna, formateo, optimización de software y más.</p>
+        </article>
+        <article class="servicio">
+          <h3>⚙️ Ensamblaje</h3>
+          <p>Armado de PCs personalizadas según tus necesidades.</p>
+        </article>
+      </div>
+
+      <h3 class="subtitulo-formulario">📩 Solicita tu servicio</h3>
+      <form class="formulario-servicio" onsubmit="enviarSolicitud(event)">
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" required />
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" required />
+
+        <label for="equipo">Tipo de equipo:</label>
+        <select id="equipo" name="equipo" required>
+          <option value="">Selecciona</option>
+          <option value="laptop">Laptop</option>
+          <option value="smartphone">Smartphone</option>
+          <option value="pc">PC de Escritorio</option>
+          <option value="otro">Otro</option>
+        </select>
+
+        <label for="problema">Descripción del problema:</label>
+        <textarea id="problema" name="problema" rows="4" required></textarea>
+
+        <button type="submit" class="btn-servicio">Enviar solicitud</button>
+      </form>
+
+      <div class="horarios-contacto">
+        <h3>📆 Horarios de atención</h3>
+        <p>Lunes a Viernes: 9:00 a.m. - 6:00 p.m.</p>
+        <p>Sábados: 9:00 a.m. - 1:00 p.m.</p>
+        <p>📞 Teléfono: +51 999 888 777</p>
+        <p>📧 Correo: soporte@techstore.com</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 TechStore. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    function enviarSolicitud(e) {
+      e.preventDefault();
+      const nombre = document.getElementById("nombre").value;
+      const correo = document.getElementById("correo").value;
+      const equipo = document.getElementById("equipo").value;
+      const problema = document.getElementById("problema").value;
+      const url = `tecnico.html?nombre=${encodeURIComponent(nombre)}&correo=${encodeURIComponent(correo)}&equipo=${encodeURIComponent(equipo)}&problema=${encodeURIComponent(problema)}`;
+      window.location.href = url;
+    }
+  </script>
+
+</body>
+<script src="script.js"></script>
+</html>
